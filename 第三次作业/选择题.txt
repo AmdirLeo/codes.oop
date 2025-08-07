@@ -1,0 +1,8 @@
+BD
+ACE
+BC
+CD
+ABC
+BC
+AC
+AD

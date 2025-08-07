@@ -1,0 +1,8 @@
+D
+ABC
+D
+AC
+D
+AB
+ABC
+ABCD
